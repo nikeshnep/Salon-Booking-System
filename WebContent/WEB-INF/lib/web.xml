@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="WebApp_ID" version="3.0">
+  <display-name>Salon</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+  </welcome-file-list>
+  <context-param>
+    <param-name>driver</param-name>
+    <param-value>com.mysql.cj.jdbc.Driver</param-value>
+  </context-param>
+  <servlet>
+    <servlet-name>UpdateBookingServlet</servlet-name>
+    <servlet-class>servlet.UpdateBookingServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UpdateBookingServlet</servlet-name>
+    <url-pattern>/UpdateBookingServlet</url-pattern>
+</servlet-mapping>
+  <servlet>
+    <servlet-name>BookAppointmentServlet</servlet-name>
+    <servlet-class>servlet.BookAppointmentServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>BookAppointmentServlet</servlet-name>
+    <url-pattern>/BookAppointmentServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>StaffServlet</servlet-name>
+    <servlet-class>servlet.StaffServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>StaffServlet</servlet-name>
+    <url-pattern>/StaffServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>GetStaffByService</servlet-name>
+    <servlet-class>servlet.GetStaffByService</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>GetStaffByService</servlet-name>
+    <url-pattern>/GetStaffByService</url-pattern>
+</servlet-mapping>
+<session-config>
+    <session-timeout>30</session-timeout>  <!-- 30 minutes -->
+</session-config>
+<servlet>
+    <servlet-name>SubmitReviewServlet</servlet-name>
+    <servlet-class>servlet.SubmitReviewServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SubmitReviewServlet</servlet-name>
+    <url-pattern>/SubmitReviewServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>DeleteAccountServlet</servlet-name>
+    <servlet-class>servlet.DeleteAccountServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteAccountServlet</servlet-name>
+    <url-pattern>/DeleteAccountServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>DeleteBookingServlet</servlet-name>
+    <servlet-class>servlet.DeleteBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteBookingServlet</servlet-name>
+    <url-pattern>/DeleteBookingServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>CancelBookingServlet</servlet-name>
+    <servlet-class>servlet.CancelBookingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>CancelBookingServlet</servlet-name>
+    <url-pattern>/CancelBookingServlet</url-pattern>
+</servlet-mapping>
+
+
+
+
+
+  
+</web-app>
